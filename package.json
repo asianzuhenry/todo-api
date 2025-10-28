@@ -1,0 +1,25 @@
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "description": "A simple and powerful RESTful To-Do API built with Node.js, Express, and MongoDB. It allows users to create, read, update, and delete (CRUD) to-do items with support for task status, timestamps, and error handling. Designed for developers learning backend development or building productivity apps.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asianzuhenry/todo-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/asianzuhenry/todo-api/issues"
+  },
+  "homepage": "https://github.com/asianzuhenry/todo-api#readme",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
